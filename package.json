@@ -1,0 +1,28 @@
+{
+  "name": "geoverio-mcp",
+  "version": "0.1.0",
+  "description": "Local GeoVerio MCP server for IP, address, tax and payroll lookups",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GeoVerio/geoverio-mcp.git"
+  },
+  "homepage": "https://www.geoverio.com/developers/",
+  "scripts": {
+    "test": "node --test"
+  },
+  "files": [
+    "index.js",
+    "client.js"
+  ],
+  "bin": {
+    "geoverio-mcp": "index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "^4.0.0"
+  }
+}
