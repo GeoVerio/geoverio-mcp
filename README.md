@@ -3,7 +3,7 @@
 Run a local stdio server for four read-only tools. Node.js 20 or newer is required.
 
 ```sh
-git clone --branch v0.1.0 https://github.com/GeoVerio/geoverio-mcp.git
+git clone --branch v0.1.1 https://github.com/GeoVerio/geoverio-mcp.git
 cd geoverio-mcp
 npm ci --ignore-scripts
 npm test
@@ -36,3 +36,7 @@ The client controls when tools run. Require confirmation before sending personal
 [Create a project](https://www.geoverio.com/register?utm_source=github&utm_medium=referral&utm_campaign=geoverio-mcp) and keep the key on the server. Requests use the project's allowance. Confirm a suggested address before using it. Treat location, tax and paycheck results as estimates. Avoid logging addresses, pay details and credentials.
 
 [API reference](https://www.geoverio.com/docs) · [Guides](https://www.geoverio.com/guides/) · [Plans](https://www.geoverio.com/pricing)
+
+## License
+
+[MIT](LICENSE)

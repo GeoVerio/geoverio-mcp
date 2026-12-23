@@ -7,7 +7,7 @@ import { z } from 'zod'
 import { GeoVerio, GeoVerioError } from './client.js'
 
 export function createServer(client = new GeoVerio()) {
-  const server = new McpServer({name: 'geoverio', version: '0.1.0'})
+  const server = new McpServer({name: 'geoverio', version: '0.1.1'})
   function tool(name, description, inputSchema, action) {
     server.registerTool(name, {
       description: description + ' Sends the supplied values to GeoVerio and uses API quota.',
